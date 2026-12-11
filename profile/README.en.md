@@ -1,4 +1,4 @@
-[![Русский](https://img.shields.io/badge/Language-Russian-blue)](https://github.com/chislitel-lab)
+[![Switch to Russian](https://img.shields.io/badge/Switch%20to%20Russian-blue)](https://github.com/chislitel-lab/.github/blob/main/profile/README.md)
 
 # Chislitel Lab
 
