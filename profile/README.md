@@ -1,4 +1,4 @@
-[![English](https://img.shields.io/badge/Language-English-blue)](https://github.com/chislitel-lab/.github/blob/HEAD/profile/README.en.md)
+[![Switch to English](https://img.shields.io/badge/Switch%20to%20English-blue)](https://github.com/chislitel-lab/.github/blob/main/profile/README.en.md)
 
 # Лаборатория Числитель
 
